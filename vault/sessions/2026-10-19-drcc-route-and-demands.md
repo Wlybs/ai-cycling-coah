@@ -68,3 +68,9 @@ related: [[races]]
 - 2025 上届：LEO LEE（Bikebaju）Men Elite + 总冠军，2:03:30、加权 288 W、1h 296 W，最后 2.5 km 单飞；同行至最后的是"新加坡国家队车手"（身份未核）。Jian Le（BikeBandits-Quick）= Men Open A 冠军、总第 3，2:04:55。本路段头名均约 1:31:48–1:31:57。
 - 历届头名在此路段约 1:30–1:32，前面只剩 2–3 人，后面断档 2–4 min。
 - 详见 `icu/analysis/2026-10-21-drcc-strava-field.md`。
+
+## 第八轮（10/22）：不坐飞机的交通
+- 本人不想坐飞机。陆路：Tuas 到怡保公路约 536 km、约 5h40（rome2rio），实际 Google 约 7.5h（MustShareNews 引述）；12 月关口拥堵风险高。NTU 靠近 Tuas 第二通道[推断]。
+- 大巴：Golden Mile/Larkin → 怡保 Terminal Meru Raya，约 7–8h（StarMart、Billion Stars 等）；能否带车无官方说明，需逐家问，拆轮装袋较可能。
+- 火车：ETS/城际禁带任何自行车，排除。
+- 建议：与同去的新加坡车手拼包车/自驾（12/11 周五出发），同时解决终点下山接驳；次选大巴需提前确认带车。
