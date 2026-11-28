@@ -1,0 +1,555 @@
+{
+  "date": "2026-10-29",
+  "scope": "已报告早餐/午饭/饭前加餐/晚饭；截至训练开始前",
+  "scoring_standard": "v2.0",
+  "user_update": "尚未训练，回复时约1小时后开始；白水量不记得",
+  "training_completed_as_reported": false,
+  "planned_training_duration_and_type": null,
+  "water_l": null,
+  "food_rows": [
+    {
+      "meal": "早餐",
+      "food": "燕麦",
+      "reported_portion": "70g",
+      "macro": {
+        "kcal": 268.1,
+        "protein_g": 8.47,
+        "carbohydrate_g": 40.46,
+        "fat_g": 6.3
+      },
+      "micro": {
+        "calcium_mg": 28.0,
+        "iron_mg": 2.45,
+        "magnesium_mg": 72.8,
+        "potassium_mg": 217.0,
+        "vitamin_B12_ug": 0.0,
+        "vitamin_C_mg": 0.0,
+        "fiber_g": 7.77,
+        "saturated_fat_g": 1.2109999999999999,
+        "vitamin_A_RAE_ug": 0.0,
+        "vitamin_D2_D3_ug": 0.0
+      },
+      "proxy_key": "F006143",
+      "source_note": "此前同款标签；沿用干重口径",
+      "assumptions": []
+    },
+    {
+      "meal": "早餐",
+      "food": "全脂纯牛奶",
+      "reported_portion": "100g",
+      "macro": {
+        "kcal": 65.2,
+        "protein_g": 3.32,
+        "carbohydrate_g": 5.2,
+        "fat_g": 3.4
+      },
+      "micro": {
+        "calcium_mg": 114,
+        "iron_mg": 0.02,
+        "magnesium_mg": 10.0,
+        "potassium_mg": 142.0,
+        "vitamin_B12_ug": 0.4,
+        "vitamin_C_mg": 0.0,
+        "fiber_g": 0.0,
+        "saturated_fat_g": 2.2,
+        "vitamin_A_RAE_ug": 42.5,
+        "vitamin_D2_D3_ug": 0.0
+      },
+      "proxy_key": "F005634",
+      "source_note": "暂沿用此前FairPrice UHT全脂奶代理，品牌/版本本餐未重述；100g≈100ml计算近似",
+      "assumptions": []
+    },
+    {
+      "meal": "早餐",
+      "food": "蓝莓",
+      "reported_portion": "40g",
+      "macro": {
+        "kcal": 22.8,
+        "protein_g": 0.296,
+        "carbohydrate_g": 5.796,
+        "fat_g": 0.132
+      },
+      "micro": {
+        "calcium_mg": 4.4,
+        "iron_mg": 0.14,
+        "magnesium_mg": 2.4,
+        "potassium_mg": 33.2,
+        "vitamin_B12_ug": 0.0,
+        "vitamin_C_mg": 0.8,
+        "fiber_g": 0.96,
+        "saturated_fat_g": 0.0,
+        "vitamin_A_RAE_ug": 0.0,
+        "vitamin_D2_D3_ug": 0.0
+      },
+      "proxy_key": "F001290",
+      "source_note": "USDA FDC171711普通蓝莓",
+      "assumptions": [],
+      "fiber_note": "沿用早餐USDA2.4g/100g纤维口径，与早餐独立JSON一致；其他微量为AUSNUT代理。"
+    },
+    {
+      "meal": "早餐",
+      "food": "鸡蛋",
+      "reported_portion": "3个",
+      "macro": {
+        "kcal": 214.5,
+        "protein_g": 18.84,
+        "carbohydrate_g": 1.08,
+        "fat_g": 14.265
+      },
+      "micro": {
+        "calcium_mg": 58.5,
+        "iron_mg": 2.4150000000000005,
+        "magnesium_mg": 15.0,
+        "potassium_mg": 160.5,
+        "vitamin_B12_ug": 1.8,
+        "vitamin_C_mg": 0.0,
+        "fiber_g": 0.0,
+        "saturated_fat_g": 3.7949999999999995,
+        "vitamin_A_RAE_ug": 195.25,
+        "vitamin_D2_D3_ug": 2.115
+      },
+      "proxy_key": "F003721",
+      "source_note": "每个50g可食部分假设；USDA FDC171287全蛋原料参考，烹调方式未报，未含额外油",
+      "assumptions": []
+    },
+    {
+      "meal": "早餐",
+      "food": "MARIGOLD Non Fat Natural Yoghurt, No Sugar Added",
+      "reported_portion": "200g",
+      "macro": {
+        "kcal": 98.0,
+        "protein_g": 9.6,
+        "carbohydrate_g": 14.2,
+        "fat_g": 0.2
+      },
+      "micro": {
+        "calcium_mg": 360,
+        "iron_mg": 0.14,
+        "magnesium_mg": 40.0,
+        "potassium_mg": 592.0,
+        "vitamin_B12_ug": 1.0,
+        "vitamin_C_mg": 0.0,
+        "fiber_g": 0.0,
+        "saturated_fat_g": 0.2,
+        "vitamin_A_RAE_ug": 0.5,
+        "vitamin_D2_D3_ug": 0.0
+      },
+      "proxy_key": "F009688",
+      "source_note": "本人此前确认绿桶同款，已核背标；无添加糖不代表总糖为0",
+      "assumptions": []
+    },
+    {
+      "meal": "午饭",
+      "food": "熟米饭",
+      "reported_portion": "150g",
+      "macro": {
+        "kcal": 195.0,
+        "protein_g": 4.035,
+        "carbohydrate_g": 42.255,
+        "fat_g": 0.4200000000000001
+      },
+      "micro": {
+        "calcium_mg": 3.0,
+        "iron_mg": 0.135,
+        "magnesium_mg": 6.0,
+        "potassium_mg": 37.5,
+        "vitamin_B12_ug": 0.0,
+        "vitamin_C_mg": 0.0,
+        "fiber_g": 1.2,
+        "saturated_fat_g": 0.06,
+        "vitamin_A_RAE_ug": 0.0,
+        "vitamin_D2_D3_ug": 0.0
+      },
+      "proxy_key": "F007661",
+      "source_note": "午饭杂菜饭150g按熟重；宏量沿用USDA168878代理，微量用非强化AUSNUT熟白米，不套强化铁叶酸",
+      "assumptions": []
+    },
+    {
+      "meal": "午饭",
+      "food": "铁板牛肉",
+      "reported_portion": "100g整道菜",
+      "macro": {
+        "kcal": 190.66156787762907,
+        "protein_g": 13.440000000000001,
+        "carbohydrate_g": 6.74,
+        "fat_g": 12.05
+      },
+      "micro": {
+        "calcium_mg": 9.9,
+        "iron_mg": 1.282,
+        "magnesium_mg": 16.6,
+        "potassium_mg": 240.5,
+        "vitamin_B12_ug": 0.55,
+        "vitamin_C_mg": 2.6,
+        "fiber_g": 0.69,
+        "saturated_fat_g": 2.8200000000000003,
+        "vitamin_A_RAE_ug": 1.375,
+        "vitamin_D2_D3_ug": 0.11
+      },
+      "source_note": "用户确认100g含配菜酱汁总熟重；熟牛肉用AUSNUT F000872带原有脂肪的普通牛排代理，不认定真实部位或肥瘦。配菜洋葱只为估算代理。50g肉是明确情景中点，非本地标准份量。",
+      "recipe_assumption": {
+        "cooked_beef_g": 50,
+        "onion_or_vegetable_proxy_g": 30,
+        "oil_g": 8,
+        "sauce_g": 12,
+        "carbohydrate_in_sauce_g": 5
+      },
+      "sensitivity": "固定整菜100g：肉40–60g、油4–12g、酱汁12g、剩余为配菜；酱汁碳水3–7g。不是测量或新加坡固定配方。"
+    },
+    {
+      "meal": "午饭",
+      "food": "干锅包菜",
+      "reported_portion": "150g整道菜",
+      "macro": {
+        "kcal": 144.39388145315488,
+        "protein_g": 2.16,
+        "carbohydrate_g": 5.24,
+        "fat_g": 12.135
+      },
+      "micro": {
+        "calcium_mg": 43.2,
+        "iron_mg": 0.5805,
+        "magnesium_mg": 14.85,
+        "potassium_mg": 398.25,
+        "vitamin_B12_ug": 0.0,
+        "vitamin_C_mg": 36.45,
+        "fiber_g": 2.835,
+        "saturated_fat_g": 1.7999999999999998,
+        "vitamin_A_RAE_ug": 13.3875,
+        "vitamin_D2_D3_ug": 0.0
+      },
+      "proxy_key": "F001987",
+      "recipe_assumption": {
+        "cooked_cabbage_g": 135,
+        "oil_g": 12,
+        "sauce_g": 3,
+        "carbohydrate_in_sauce_g": 2
+      },
+      "sensitivity": "油8–20g；若含五花肉且未报告会改变结果"
+    },
+    {
+      "meal": "午饭",
+      "food": "清蒸巴沙鱼",
+      "reported_portion": "150g整道熟菜（含配菜、汁）",
+      "macro": {
+        "kcal": 120.64627151051626,
+        "protein_g": 17.549999999999997,
+        "carbohydrate_g": 3.08,
+        "fat_g": 3.9349999999999996
+      },
+      "micro": {
+        "calcium_mg": 34.2,
+        "iron_mg": 0.6255,
+        "magnesium_mg": 34.65,
+        "potassium_mg": 448.65,
+        "vitamin_B12_ug": 1.8,
+        "vitamin_C_mg": 12.15,
+        "fiber_g": 0.945,
+        "saturated_fat_g": 0.8400000000000001,
+        "vitamin_A_RAE_ug": 4.4625,
+        "vitamin_D2_D3_ug": 0.036000000000000004
+      },
+      "proxy_key": "F000403",
+      "recipe_assumption": {
+        "cooked_basa_g": 90,
+        "vegetable_proxy_g": 45,
+        "oil_g": 2,
+        "sauce_g": 13,
+        "carbohydrate_in_sauce_g": 2
+      },
+      "sensitivity": "整菜固定150g，鱼75–105g、油0–5g、酱汁13g、其余为配菜；酱汁碳水0–4g。",
+      "source_note": "撤回150g全为净鱼肉假设。配菜以普通熟包菜的组成代理，不新增实际吃包菜事实；90g净鱼是情景中点非本人称量。"
+    },
+    {
+      "meal": "饭前加餐",
+      "food": "榴莲威化夹心雪糕（候选Magnolia）",
+      "reported_portion": "1个，Prime购入S$1.60",
+      "macro": {
+        "kcal": 94,
+        "protein_g": 1.2,
+        "carbohydrate_g": 11.9,
+        "fat_g": 4.5
+      },
+      "micro": {
+        "calcium_mg": 33.849999999999994,
+        "iron_mg": 0.14500000000000002,
+        "magnesium_mg": 5.5,
+        "potassium_mg": 56.550000000000004,
+        "vitamin_B12_ug": 0.0,
+        "vitamin_C_mg": 0.0,
+        "fiber_g": 0.6,
+        "saturated_fat_g": 2.6,
+        "vitamin_A_RAE_ug": 58.06666666666667,
+        "vitamin_D2_D3_ug": 0.0175
+      },
+      "brand_candidate": "Magnolia Wafer Durian62ml，未由本人认包装",
+      "label_source": "https://media.nedigital.sg/fairprice/fpol/media/images/product/XL/13145804_BXL1_20250616.jpg",
+      "label_other": {
+        "fiber_g": 0.6,
+        "total_sugars_g": 8.3,
+        "saturated_fat_g": 2.6,
+        "sodium_mg": 41
+      },
+      "micro_proxy": "仅未标微量暂用普通冰淇淋35g+威化5g，不是62ml=40g实测；宏量/纤维/饱和脂肪仍用候选标签"
+    },
+    {
+      "meal": "晚饭",
+      "food": "熟米饭",
+      "reported_portion": "450g",
+      "macro": {
+        "kcal": 585.0,
+        "protein_g": 12.105,
+        "carbohydrate_g": 126.765,
+        "fat_g": 1.2600000000000002
+      },
+      "micro": {
+        "calcium_mg": 9.0,
+        "iron_mg": 0.405,
+        "magnesium_mg": 18.0,
+        "potassium_mg": 112.5,
+        "vitamin_B12_ug": 0.0,
+        "vitamin_C_mg": 0.0,
+        "fiber_g": 3.6,
+        "saturated_fat_g": 0.18,
+        "vitamin_A_RAE_ug": 0.0,
+        "vitamin_D2_D3_ug": 0.0
+      },
+      "proxy_key": "F007661",
+      "source_note": "午饭杂菜饭150g按熟重；宏量沿用USDA168878代理，微量用非强化AUSNUT熟白米，不套强化铁叶酸",
+      "assumptions": []
+    },
+    {
+      "meal": "晚饭",
+      "food": "西红柿",
+      "reported_portion": "150g",
+      "macro": {
+        "kcal": 27,
+        "protein_g": 1.32,
+        "carbohydrate_g": 5.835,
+        "fat_g": 0.3
+      },
+      "micro": {
+        "calcium_mg": 16.5,
+        "iron_mg": 0.345,
+        "magnesium_mg": 15.0,
+        "potassium_mg": 315.0,
+        "vitamin_B12_ug": 0.0,
+        "vitamin_C_mg": 21.0,
+        "fiber_g": 1.65,
+        "saturated_fat_g": 0.0,
+        "vitamin_A_RAE_ug": 25.5,
+        "vitamin_D2_D3_ug": 0.0
+      },
+      "proxy_key": "F009193",
+      "assumptions": [
+        "生熟未报，暂按原料150g；微量原料参考，长时间烹调会改变维C"
+      ]
+    },
+    {
+      "meal": "晚饭",
+      "food": "西兰花",
+      "reported_portion": "150g",
+      "macro": {
+        "kcal": 52.5,
+        "protein_g": 3.57,
+        "carbohydrate_g": 10.77,
+        "fat_g": 0.615
+      },
+      "micro": {
+        "calcium_mg": 39.0,
+        "iron_mg": 0.87,
+        "magnesium_mg": 18.0,
+        "potassium_mg": 271.5,
+        "vitamin_B12_ug": 0.0,
+        "vitamin_C_mg": 85.5,
+        "fiber_g": 3.75,
+        "saturated_fat_g": 0.10500000000000002,
+        "vitamin_A_RAE_ug": 56.25,
+        "vitamin_D2_D3_ug": 0.0
+      },
+      "proxy_key": "F001900",
+      "assumptions": [
+        "生熟未报，暂用熟可食150g普通蒸煮参考，不额外另算油"
+      ]
+    },
+    {
+      "meal": "晚饭",
+      "food": "鸡蛋",
+      "reported_portion": "4个",
+      "macro": {
+        "kcal": 286,
+        "protein_g": 25.12,
+        "carbohydrate_g": 1.44,
+        "fat_g": 19.02
+      },
+      "micro": {
+        "calcium_mg": 78.0,
+        "iron_mg": 3.22,
+        "magnesium_mg": 20.0,
+        "potassium_mg": 214.0,
+        "vitamin_B12_ug": 2.4,
+        "vitamin_C_mg": 0.0,
+        "fiber_g": 0.0,
+        "saturated_fat_g": 5.06,
+        "vitamin_A_RAE_ug": 260.3333333333333,
+        "vitamin_D2_D3_ug": 2.82
+      },
+      "proxy_key": "F003721",
+      "assumptions": [
+        "每个50g可食部分，200g；宏量原料USDA全蛋、微量熟全蛋代理，额外油单列"
+      ]
+    },
+    {
+      "meal": "晚饭",
+      "food": "豆腐（暂沿用Fortune嫩豆腐）",
+      "reported_portion": "150g",
+      "macro": {
+        "kcal": 85.95,
+        "protein_g": 7.95,
+        "carbohydrate_g": 4.35,
+        "fat_g": 4.2
+      },
+      "micro": {
+        "calcium_mg": 161.55,
+        "iron_mg": 2.7,
+        "magnesium_mg": 93.0,
+        "potassium_mg": 301.5,
+        "vitamin_B12_ug": 0.0,
+        "vitamin_C_mg": 0.0,
+        "fiber_g": 3.45,
+        "saturated_fat_g": 0.75,
+        "vitamin_A_RAE_ug": 0.0,
+        "vitamin_D2_D3_ug": 0.0
+      },
+      "proxy_key": "F009183",
+      "source_note": "本人本轮补充实际150g豆腐，未重述型号；暂沿用此前Fortune Japanese Silken Tofu with Omega3 DHA标签转录，57.3kcal/P5.3/C2.9/F2.8/Ca107.7mg/sat0.5g每100g；未标微量用AUSNUT普通嫩豆腐代理，不认证品牌DHA剂量。",
+      "assumptions": [
+        "豆腐类型暂假设嫩豆腐，非本人已确认本餐Fortune品牌；若是硬豆腐/蛋豆腐需替换"
+      ]
+    },
+    {
+      "meal": "晚饭",
+      "food": "家常烹调油（本人报全天3–5g，中点4g）",
+      "reported_portion": "本人估计合计3–5g，中央4g",
+      "macro": {
+        "kcal": 36,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 4
+      },
+      "micro": {
+        "saturated_fat_g": 0.6
+      },
+      "assumptions": [
+        "本人今天实际用油估计3–5g，中央4g；覆盖旧10g默认值",
+        "为展示每餐小计，将家常油暂归晚饭计算，早餐/晚饭真实分配未报；不改变全日总量",
+        "午饭外食油中央22g已含菜内，独立于本人家常用油；不是本人报告外食油22g",
+        "喷两下不固定等于4g，喷头流量未测"
+      ],
+      "home_oil_g_range": [
+        3,
+        5
+      ]
+    }
+  ],
+  "macronutrient_total": {
+    "kcal": 2485.7517208413,
+    "protein_g": 128.976,
+    "carbohydrate_g": 285.111,
+    "fat_g": 86.732
+  },
+  "micronutrient_estimate": {
+    "calcium_mg": 993.1000000000001,
+    "iron_mg": 15.472999999999999,
+    "magnesium_mg": 381.79999999999995,
+    "potassium_mg": 3540.65,
+    "vitamin_B12_ug": 7.949999999999999,
+    "vitamin_C_mg": 158.5,
+    "fiber_g": 27.449999999999996,
+    "saturated_fat_g": 22.221,
+    "vitamin_A_RAE_ug": 657.625,
+    "vitamin_D2_D3_ug": 5.0985
+  },
+  "meal_totals": {
+    "早餐": {
+      "kcal": 668.6,
+      "protein_g": 40.526,
+      "carbohydrate_g": 66.736,
+      "fat_g": 24.297
+    },
+    "午饭": {
+      "kcal": 650.7017208413002,
+      "protein_g": 37.185,
+      "carbohydrate_g": 57.315000000000005,
+      "fat_g": 28.54
+    },
+    "饭前加餐": {
+      "kcal": 94,
+      "protein_g": 1.2,
+      "carbohydrate_g": 11.9,
+      "fat_g": 4.5
+    },
+    "晚饭": {
+      "kcal": 1072.45,
+      "protein_g": 50.065000000000005,
+      "carbohydrate_g": 149.16,
+      "fat_g": 29.395
+    }
+  },
+  "produce_g_estimated": 550,
+  "oil_assumed_g_total": 26,
+  "oil_allocation": {
+    "lunch_beef": 8,
+    "lunch_cabbage": 12,
+    "lunch_fish": 2,
+    "home_breakfast_and_dinner_combined": 4
+  },
+  "confidence": "截至晚餐食物估算中B，午饭肉鱼占比与配方C；范围为情景不是置信区间",
+  "daily_final_score": null,
+  "daily_final_score_note": "用户明确训练尚未开始，此处不是全天最终摄入/训练结算；完成后统一完整100分评分+可信度，不输出部分覆盖率",
+  "sensitivity_not_confidence_interval": true,
+  "excluded_from_precise_micro_accounting": [
+    "外食酱汁钠与实际盐量未核；不把所列成分钠小计当全日钠",
+    "未知油种的维E等不以通用植物油假造具体值"
+  ],
+  "sync_timestamp": "2026-10-29T18:05:42.884097",
+  "sync_success": true,
+  "activity_at_sync": "无10/29已上传活动，与本人尚未训练一致；不等于今天全休",
+  "sources": [
+    "nutrition/foods.md",
+    "nutrition/evidence/2026-10-29-breakfast-calculation.json",
+    "nutrition/evidence/2026-10-29-ausnut-selected-foods.json",
+    "nutrition/evidence/ausnut-2023-selected-foods.json"
+  ],
+  "user_clarification": "午饭各菜均含配菜酱汁总熟重量，牛肉为熟肉；“不是熟肉”为口误，本人随后订正为熟肉，并补充晚饭150g豆腐。未确认肉的肥瘦。",
+  "estimate_revision": "3; user reported home oil3–5g and requested per-meal subtotals",
+  "prior_estimate_archive": "nutrition/evidence/2026-10-29-intake-initial-estimate.json",
+  "lunch_meat_fish_sensitivity": [
+    {
+      "kcal": 556.848948374761,
+      "protein_g": 32.224000000000004,
+      "carbohydrate_g": 54.535000000000004,
+      "fat_g": 21.432000000000002
+    },
+    {
+      "kcal": 753.3441682600383,
+      "protein_g": 42.13,
+      "carbohydrate_g": 60.071,
+      "fat_g": 36.647
+    }
+  ],
+  "scenario_note": "上述午饭情景仅变肉鱼占比、对应配菜、肉鱼两道菜油酱；包菜油量和其他餐保持中央值。上版2290–2770范围已被替代，不沿用为新版区间。",
+  "home_oil_user_reported_g_range": [
+    3,
+    5
+  ],
+  "oil_allocation_note": "26g为外食油假设22g＋本人家常油估计中点4g，不是本人实际报全天总油26g；餐次展示将家常4g暂计晚饭。",
+  "home_oil_only_energy_sensitivity_kcal": [
+    2476.7517208413,
+    2494.7517208413
+  ],
+  "home_oil_only_fat_sensitivity_g": [
+    85.732,
+    87.732
+  ]
+}
