@@ -71,10 +71,10 @@ def draw_profiles(ax, nk, ne, ok, oe):
     ax.annotate("旧版终点 1508 m", xy=(ok[-1], oe[-1]), xytext=(57.0, 1235),
                 fontsize=8.5, color=TEXT_1, arrowprops=dict(arrowstyle="-", color=OLD_C, lw=1))
     notes = [
-        (6.8, 230, "0–14 km\n平路（含4 km中立）"),
-        (15.3, 430, "14–16.5 km 陡墙\n2.5 km 均7%\n最陡1 km读数约10%"),
-        (25.5, 990, "16.5–51 km 台阶式长坡：35 km 均3.1%\n约1 km 的5–6%陡段与平段/小下坡交替"),
-        (43.6, 1395, "46–51 km\n最难5 km 均4.8%\n末1 km约7.8%"),
+        (6.8, 230, "0–14 km\n平路（中立区 4–6 km）"),
+        (15.3, 430, "约14–16.5 km 陡墙（divider）\nStrava 3.06 km 5.1%\n核心 2.6 km 6.2%"),
+        (25.5, 990, "16.5–51 km 台阶式长坡：35 km 均3.1%\n多段 1–2 km 的5–6%陡段与平段/小下坡交替"),
+        (43.6, 1395, "46–51 km 最难一段\nGarmin 4.8% / Strava 4.3%"),
         (54.6, 1080, "51–58 km 起伏段\n两次约40 m下坡\n再爬回"),
     ]
     for x, y, s in notes:
