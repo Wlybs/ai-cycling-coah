@@ -1,0 +1,49 @@
+{
+  "source": "Strava public activities from DRCC 2025 race day (2025-12-07), read from activity pages on 2026-11-28 (logged-in browser). Times are segment elapsed times; power is Strava segment average power where the rider has a power meter; hr = average heart rate.",
+  "riders": {
+    "A": {"label": "2025 overall winner (Men Elite)", "activity": 16671250676, "device_distance_km": 59.76, "moving_time": "2:03:30", "weighted_avg_w": 288, "total_kj": 1980},
+    "B": {"label": "2025 Men Open A 1st (overall 3rd)", "activity": 16671138039, "device_distance_km": 59.53, "moving_time": "2:04:36", "weighted_avg_w": null, "total_kj": null},
+    "C": {"label": "2025 Men Open A 2nd", "activity": 16671137089, "device_distance_km": 59.53, "moving_time": "2:08:16", "weighted_avg_w": 288, "total_kj": 2035}
+  },
+  "from_start_segments": [
+    {"name": "DRCC KOM 1st 20KM", "km": 20.04, "gain_m": 349, "A": ["38:10", 251, 162], "B": ["38:12", null, 175], "C": ["37:59", 242, null]},
+    {"name": "DRCC KOM 1st 25KM", "km": 24.04, "gain_m": 462, "A": ["46:25", 259, 164], "B": ["46:25", null, 176], "C": ["46:21", 253, null]},
+    {"name": "DRCC KOM 1st 30KM", "km": 29.51, "gain_m": 613, "A": ["57:59", 262, 165], "B": ["57:59", null, 177], "C": ["58:11", 260, null]},
+    {"name": "DRCC2023 1st 35km", "km": 36.08, "gain_m": 833, "A": ["1:12:27", 268, 166], "B": ["1:12:34", null, 178], "C": ["1:14:09", 263, null]},
+    {"name": "40KM DRCC KOM", "km": 40.76, "gain_m": 924, "A": ["1:22:42", 262, 165], "B": ["1:22:50", null, 177], "C": ["1:24:24", 261, null]},
+    {"name": "DRCC KOM (Symphony Hotel - KG Palas)", "km": 43.20, "gain_m": 1167, "A": ["1:27:15", 271, 168], "B": ["1:27:51", null, 178], "C": ["1:30:30", 265, null]},
+    {"name": "Ah-Pit DRCC KOM !!!", "km": 58.29, "gain_m": 1429, "A": ["1:59:19", 272, 168], "B": ["2:00:17", null, 178], "C": ["2:04:58", 266, null]},
+    {"name": "DRCC KOM 2022 (Symphony Suites Hotel - Blue Valley)", "km": 60.10, "gain_m": 1414, "A": ["2:02:40", 268, 167], "B": ["2:03:42", null, 178], "C": ["2:07:55", 264, null]}
+  ],
+  "section_segments": [
+    {"name": "Geli2 Flats To KOM", "km": 7.29, "grade_pct": 0.1, "A": ["12:35", 153, 130], "B": ["12:35", null, 157], "C": ["12:23", 145, null]},
+    {"name": "Divider section 3km", "km": 3.06, "grade_pct": 5.1, "A": ["7:46", 345, 187], "B": ["7:47", null, 192], "C": ["7:45", 369, null]},
+    {"name": "A181 Climb (divider core)", "km": 2.63, "grade_pct": 6.2, "A": ["7:03", 355, 187], "B": ["7:03", null, 193], "C": ["7:03", 381, null]},
+    {"name": "AFTER DIVIDER", "km": 13.19, "grade_pct": 2.6, "A": ["28:01", 287, 174], "B": ["28:01", null, 182], "C": ["28:24", 292, null]},
+    {"name": "Curve bridge thru to Water Section", "km": 2.10, "grade_pct": 6.4, "A": ["5:19", 303, 178], "B": ["5:22", null, 183], "C": ["5:20", 311, null]},
+    {"name": "A181 Climb", "km": 1.66, "grade_pct": 5.8, "A": ["4:35", 316, 180], "B": ["4:38", null, 184], "C": ["4:36", 331, null]},
+    {"name": "A181 Climb", "km": 2.63, "grade_pct": 4.9, "A": ["6:21", 326, 180], "B": ["6:20", null, 184], "C": ["6:29", 336, null]},
+    {"name": "After Pos raya section", "km": 1.57, "grade_pct": 5.7, "A": ["3:17", 267, 176], "B": ["3:18", null, 180], "C": ["3:19", 286, null]},
+    {"name": "The Climb to 1st Bridge section", "km": 3.65, "grade_pct": 2.3, "A": ["7:27", 272, 168], "B": ["7:29", null, 180], "C": ["7:28", 289, null]},
+    {"name": "A181 Climb", "km": 3.06, "grade_pct": 3.7, "A": ["6:52", 278, 169], "B": ["6:53", null, 181], "C": ["7:13", 286, null]},
+    {"name": "1st Long Bridge to 2nd Long Bridge", "km": 10.45, "grade_pct": 3.0, "A": ["22:29", 285, 169], "B": ["22:29", null, 180], "C": ["24:36", 273, null]},
+    {"name": "A181 Climb", "km": 1.04, "grade_pct": 8.1, "A": ["2:25", 282, 168], "B": ["2:26", null, 182], "C": ["2:37", 280, null]},
+    {"name": "A181 Climb", "km": 3.96, "grade_pct": 3.9, "A": ["8:53", 301, 169], "B": ["8:58", null, 179], "C": ["9:51", 289, null]},
+    {"name": "A181 Climb", "km": 4.90, "grade_pct": 4.3, "A": ["11:27", 300, 176], "B": ["11:50", null, 184], "C": ["12:41", 291, null]},
+    {"name": "A181 Climb", "km": 2.78, "grade_pct": 3.9, "A": ["7:19", 269, 166], "B": ["7:02", null, 177], "C": ["7:49", 272, null]},
+    {"name": "A181 Climb", "km": 2.05, "grade_pct": 5.3, "A": ["5:10", 289, 171], "B": ["5:22", null, 179], "C": ["5:30", 305, null]},
+    {"name": "KOM 10KM", "km": 10.19, "grade_pct": 1.5, "A": ["19:24", 278, 172], "B": ["20:01", null, 178], "C": ["20:36", 274, null]},
+    {"name": "Cameron KOM 2015 Final 1KM", "km": 1.03, "grade_pct": 1.5, "A": ["1:52", 290, 172], "B": ["1:58", null, 180], "C": ["2:04", 249, null]},
+    {"name": "Cameron KOM 2015 Final Climb before Finish", "km": 0.62, "grade_pct": 3.6, "A": ["1:17", 322, 174], "B": ["1:22", null, 179], "C": ["1:27", 307, null]}
+  ],
+  "long_segments": [
+    {"name": "Cameron Highlands Climb From Simpang Pulai.", "km": 42.02, "grade_pct": 3.1, "A": ["1:31:48", 287, 172], "B": ["1:31:57", null, 181], "C": ["1:36:37", 287, null]},
+    {"name": "1st Long Bridge to Asli Store/Restaurant", "km": 19.84, "grade_pct": 3.2, "A": ["44:35", 281, 170], "B": ["44:52", null, 180], "C": ["48:42", 272, null]},
+    {"name": "DRCC 2023 36KM to FINISH", "km": 22.07, "grade_pct": 2.6, "A": ["46:29", 280, 172], "B": ["47:21", null, 179], "C": ["50:28", 272, null]}
+  ],
+  "full_course_segment_2025_entries_top125": {
+    "segment": "DRCC KOM 2022 (Symphony Suites Hotel - Blue Valley), Strava 33393449, 60.1 km, 971 athletes all-time",
+    "note": "Only each athlete's all-time best is listed, so 2025 riders whose best is from another year are missing.",
+    "times": ["2:02:40", "2:03:42", "2:07:55", "2:09:30", "2:10:06", "2:10:22", "2:10:33", "2:10:34", "2:10:35", "2:10:45", "2:11:48", "2:12:26", "2:12:35", "2:14:30", "2:15:19", "2:16:09", "2:16:11", "2:16:36", "2:16:44", "2:17:20", "2:19:29", "2:19:51", "2:19:52", "2:19:55", "2:20:00", "2:22:15", "2:23:06", "2:23:07", "2:23:15", "2:23:35", "2:23:38", "2:24:00", "2:25:50", "2:27:30", "2:27:32", "2:28:16", "2:28:22", "2:29:05", "2:29:25"]
+  }
+}
