@@ -11,7 +11,8 @@
 
 - 用户10/17新增意向，未报名/付款；周日07:30，怡保Symphony Suites Hotel→Blue Valley Cameron Highlands（主办方设计海报转载可核）。
 - 用户比赛日23岁，海报Men Open A18–23范围相符；中国籍、暂无UCI执照能否参赛需正式规则，不能因International就保证。
-- 路线（10/19官方页可读，剖面图数字化，非GPX）：0–14km平路含4km中立；14–16.25km陡墙约7.7%；16.25–52km长缓坡约3.2%；52–58.5km山顶平台；末3km约2–3%。所有组别同时发车，单车道不得越线，每组前10名获奖。2483m总爬升/28.9%极值推断为制图噪声。详见`icu/analysis/2026-10-19-drcc-route-profile.md`。海报late bird列截至11/1，实际余位/截止待报名系统确认。
+- **路线以 11/28 复核为准**：主办方10月改线，官方 Garmin 路线381143142（10/02建）59.93km/+1626/−206m，终点Blue Valley约1470m。0–14km平路（含4km中立）；14–16.5km陡墙均约7%（最陡1km读数约10%）；16.5–51km台阶式长坡均3.1%（8段约1km的5–6%陡段与平段/三次约20m小下坡交替）；46–51km最难5km均4.8%、末1km约7.8%；51–58km起伏（两次约40m下坡再爬回）；末约1.7km约3.5%。海拔为Garmin地形模型推算、非实测，末段坡形待实地核。详[[sessions/2026-11-28-drcc-route-recheck]]、`icu/analysis/2026-11-28-drcc-new-route/`。
+- ~~旧路线（10/19官方页剖面图数字化）：…52–58.5km山顶平台；末3km约2–3%到1508m（61.5km）~~ 前约51km与新版同一条路仍可参考，最后约9km已作废。原文见`icu/analysis/2026-10-19-drcc-route-profile.md`。所有组别同时发车，单车道不得越线，每组前10名获奖（10/19规程图）。海报late bird列截至11/1，实际余位/截止待报名系统确认。
 - 2026-10-25本人确认：DRCC仍是短期主要比赛，按每周2堂硬课备赛（plan revision34）；本人已报名（10/25告知；此前vault未记录，教练误报"未报名"）。
 - 教练建议优先级：该赛短期A，Faber/CP3为中途检验，2027目标保留。最后一周12/7起专门减量，12/6不全力Crazies；当前方案[[plans/2026-10-19-faber-and-drcc-eight-week]]，尚未推ICU。
 - 核查、来源与未知项见 `icu/analysis/2026-10-17-drcc-event-verification.md`。官方 https://checkpointspot.asia/event/drcc-international-kom-challenge-2026 访问受限；没有代联系或报名。
