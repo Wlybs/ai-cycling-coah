@@ -1,0 +1,30 @@
+== fitness_trend current: {"date":"2026-11-29","ctl":91.7,"atl":111.3,"tsb":-19.7,"ramp_rate":4.9}
+== last 7 days:
+== activities since 11/02:
+2026-11-02 Ride 179min load 143 NP 208 i204778224 | RT faber attempt cp3 test
+2026-11-04 VirtualRide 240min load 176 NP 199 i205708592 | 4h z2 after whole day in lab…tiring🫩
+2026-11-05 VirtualRide 5min load 2 NP 150 i206106463 | 虚拟骑行
+2026-11-05 VirtualRide 4min load 2 NP 164 i206103756 | 虚拟骑行
+2026-11-06 VirtualRide 130min load 103 NP 207 i206396431 | 2h z2 recovery, no leg
+2026-11-08 Ride 155min load 104 NP 190 i207214444 | 与世巡赛车手和邹指导骑行sentosa
+2026-11-10 VirtualRide 130min load 116 NP 219 i208314726 | Zwift - 2h z2 top
+2026-11-10 VirtualRide 5min load 1 NP 107 i208265309 | 虚拟骑行
+2026-11-12 Ride 155min load 146 NP 226 i210265511 | Singapore 公路骑行
+2026-11-14 VirtualRide 250min load 166 NP 189 i209767009 | 虚拟骑行
+2026-11-15 Ride 119min load 164 NP 273 i210129944 | first rainy crazies ⛈️
+2026-11-17 VirtualRide 168min load 140 NP 212 i211053168 | 5x5 min low cadence strength training
+2026-11-18 Ride 178min load 184 NP 236 i211480483 | faber x 13 threshold ride (more weight, 
+2026-11-19 VirtualRide 76min load 46 NP 182 i212022591 | recovery ride
+2026-11-21 Ride 204min load 137 NP 190 i212680486 | easy ride with don and romeo🥳
+2026-11-22 Ride 119min load 161 NP 270 i213018525 | nice weather crazies and nice break away
+2026-11-23 VirtualRide 100min load 68 NP 192 i213475460 | Morning easy fasted Ride
+2026-11-24 Ride 152min load 158 NP 237 i213898834 | 3x10min over-under threshold (sunny heat
+2026-11-25 VirtualRide 250min load 189 NP 202 i214373802 | Zwift - 4h z2 mitochondria training
+2026-11-26 Ride 180min load 137 NP 203 i214965761 | few ppl awe group ride so still mitochon
+2026-11-28 Ride 179min load 129 NP 197 i215628841 | base ride, new climb discovery
+2026-11-29 Ride 115min load 150 NP 265 i215884843 | unlucky day, first flat tire, then di2 d
+== weekly (Mon start): load / hours / n
+2026-11-01 530 11.9h 6
+2026-11-08 593 11.0h 5
+2026-11-15 668 12.4h 5
+2026-11-22 831 16.3h 6
